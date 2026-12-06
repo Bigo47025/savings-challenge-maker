@@ -7,6 +7,6 @@
   "theme_color": "#10241c",
   "description": "Build and track 52-week, 100-envelope, $5-bill, custom-goal, and no-spend savings challenges. Data stays on this device.",
   "icons": [
-    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    { "src": "assets/img/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
 }

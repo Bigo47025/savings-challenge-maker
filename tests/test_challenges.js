@@ -1,5 +1,5 @@
 const assert = require("assert");
-const S = require("../challenges.js");
+const S = require("../assets/js/challenges.js");
 
 // 52-week forward: $1..$52, total $1,378
 const fwd = S.week52("forward", 1);

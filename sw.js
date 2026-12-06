@@ -1,12 +1,12 @@
-const CACHE = "savings-challenge-maker-v1";
+const CACHE = "savings-challenge-maker-v2";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css",
-  "./challenges.js",
-  "./app.js",
+  "./assets/css/styles.css",
+  "./assets/js/challenges.js",
+  "./assets/js/app.js",
   "./manifest.json",
-  "./assets/icon.svg"
+  "./assets/img/icon.svg"
 ];
 
 self.addEventListener("install", function (e) {
