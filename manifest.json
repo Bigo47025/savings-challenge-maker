@@ -1,0 +1,12 @@
+{
+  "name": "Savings Challenge Maker",
+  "short_name": "Savings",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10241c",
+  "theme_color": "#10241c",
+  "description": "Build and track 52-week, 100-envelope, $5-bill, custom-goal, and no-spend savings challenges. Data stays on this device.",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
