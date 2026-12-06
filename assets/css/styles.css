@@ -293,3 +293,6 @@ input, select, textarea {
 @media (max-width: 520px) {
   .envelope-grid { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
 }
+
+/* Layout stability: reserve the first screen so content drawn by JavaScript does not push the footer up and down (CLS). */
+main{min-height:100vh;min-height:100svh}
